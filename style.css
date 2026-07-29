@@ -1,146 +1,204 @@
-body{ 
-    background-color: #12372a;
-    border-radius: 15px;
-    font-family: Arial, Helvetica, sans-serif;
+body{
 
+    background-color:#12372a;
+    border-radius:15px;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-header { 
-    position: fixed;
-    text-align: center;
-    color: #a9dfbf;
-    background-color: #12372a;
-    border-bottom: 2px solid #a9dfbf;
-    width: 100%;
-    left: 0;
-    top: 0;
-    padding: 1px;
-}
+/* Bon choix de couleurs. */
 
-p{ 
-    text-align: center;
-    font-size:20px;
-    font-weight: normal;
-    padding: 1px;
-}
+header{
 
-section{ 
-    text-align: center;
-    padding-top: 60px;
-}
-section h1{ 
-    text-align: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: 40px ;
-    font-weight: bolder;
-    color: #a9dfbf; 
-}
+    position:fixed;
 
-section p{ 
+    /*  Très bien : position: fixed est correctement utilisée. */
+
     text-align:center;
-    color: #f8f9fa;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-size: medium;
-    font-weight: normal;
-    line-height: 1.8;
-    letter-spacing: normal;
-    word-spacing: normal;
-    margin: 15px auto;
-    padding: 20px;
-    max-width: 800px;
+    color:#a9dfbf;
+    background-color:#12372a;
+    border-bottom:2px solid #a9dfbf;
+    width:100%;
+    left:0;
+    top:0;
+    padding:1px;
 }
 
-section button { 
-    color: #12372a;
-    background-color:  #52b788;
-    text-align: center;
-    border-radius: 10px;
-    border-color: #52b788;
-    font-size: 20px;
-    font-family: 'Times New Roman', Times, serif;
-    padding: 15px 35px;
-    margin-left: 40px;
-    
+p{
+    text-align:center;
+    font-size:20px;
+    font-weight:normal;
+    padding:1px;
+}
 
+section{
+
+    text-align:center;
+    padding-top:60px;
+
+    /*  Cette section pouvait également utiliser position: relative selon les consignes. */
 }
-.cards{ 
-    height: 600px;
-    position: relative;
-    top: 30px; 
-     
+
+section h1{
+
+    text-align:center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:40px;
+    font-weight:bolder;
+    color:#a9dfbf;
 }
-.cards h2{ 
-    color: #a9dfbf;
-}
-.cards img{ 
-    width: 260px;
-    height: 120px;
-    border-radius: 10px;
-}
-.c{ 
-    position: absolute;
-    left: 220px;
-    top: 100px;
-    background-color: #1e4d3a;
-    border-radius: 10px;
-    margin: 20px;
-    padding: 20px;
-    width: 260px;
-    height: 420px;
-    border: 2px solid #52b788;
-}
-.htmlcss{ 
-    position: absolute;
-    left: 560px;
-    top: 100px;
-    background-color: #1e4d3a;
-    border-radius: 10px;
-    margin: 20px;
-    padding: 20px;
-    width: 260px;
-    height: 420px;
-    border: 2px solid #52b788;
-}
-.algo{ 
-    position: absolute;
-    left: 900px;
-    top: 100px;
-    background-color: #1e4d3a;
-    border-radius: 10px;
-    margin: 20px;
+
+section p{
+
+    text-align:center;
+    color:#f8f9fa;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:medium;
+    line-height:1.8;
+    margin:15px auto;
     padding:20px;
-    width: 260px;
-    height: 420px;
-    border: 2px solid #52b788;
+    max-width:800px;
 }
 
-.cards p{ 
-    line-height: 1.6;
-    min-height: 80px;
-}
-.c button,.htmlcss button,.algo button{ 
-    bottom: 20px;
-    left: 20px;
-    position: absolute;
-    
-    
+/* Très bonne mise en forme du texte. */
+
+section button{
+
+    color:#12372a;
+    background-color:#52b788;
+    text-align:center;
+    border-radius:10px;
+    border-color:#52b788;
+    font-size:20px;
+    padding:15px 35px;
+    margin-left:40px;
 }
 
-footer{ 
-    
-    background-color: #12372a;
-    border-top: 2px solid #52b788;
-    padding: 2px;
-    margin: 20px;
-    width: 100%;
-    position: relative;
-    
+/* Bouton bien présenté. */
+
+.cards{
+
+    position:relative;
+
+    /* Très bien : position: relative est correctement utilisée. */
+
+    height:600px;
+    top:30px;
 }
-footer p{ 
-    text-align: center;
-    color: #f8f9fa;
-    font-size: small;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-weight: normal;
-    
+
+.cards h2{
+    color:#a9dfbf;
 }
+
+.cards img{
+
+    width:260px;
+    height:120px;
+    border-radius:10px;
+}
+
+/* Images bien dimensionnées. */
+
+.c{
+
+    position:absolute;
+
+    /* Très bien : position: absolute est correctement utilisée. */
+
+    left:220px;
+    top:100px;
+    background-color:#1e4d3a;
+    border-radius:10px;
+    margin:20px;
+    padding:20px;
+    width:260px;
+    height:420px;
+    border:2px solid #52b788;
+}
+
+.htmlcss{
+
+    position:absolute;
+
+    /* Très bien : position: absolute est correctement utilisée. */
+
+    left:560px;
+    top:100px;
+    background-color:#1e4d3a;
+    border-radius:10px;
+    margin:20px;
+    padding:20px;
+    width:260px;
+    height:420px;
+    border:2px solid #52b788;
+}
+
+.algo{
+
+    position:absolute;
+
+    /*  Très bien : position: absolute est correctement utilisée. */
+
+    left:900px;
+    top:100px;
+    background-color:#1e4d3a;
+    border-radius:10px;
+    margin:20px;
+    padding:20px;
+    width:260px;
+    height:420px;
+    border:2px solid #52b788;
+}
+
+.cards p{
+    line-height:1.6;
+    min-height:80px;
+}
+
+.c button,
+.htmlcss button,
+.algo button{
+
+    position:absolute;
+
+    /*  Bonne utilisation de position: absolute. */
+
+    bottom:20px;
+    left:20px;
+}
+
+footer{
+
+    background-color:#12372a;
+    border-top:2px solid #52b788;
+    padding:2px;
+    margin:20px;
+    width:100%;
+
+    position:relative;
+
+    /*  Position relative correctement utilisée. */
+}
+
+footer p{
+
+    text-align:center;
+    color:#f8f9fa;
+    font-size:small;
+}
+
+/*
+Félicitations !
+
+Excellent travail !
+
+ Les positions demandées sont bien utilisées :
+✔ position: fixed
+✔ position: relative
+✔ position: absolute
+
+Le code est propre, organisé et les cartes sont bien positionnées.
+
+ Continue comme ça !
+
+ Crée ta propre page d'accueil AB Informatique.
+*/
